@@ -32,9 +32,9 @@
 [info] - should тш ты Єш эхя│фЄтхЁфцхэ│ яютхЁэхээ  т цєЁэры│
 [info] ╘ЁруьхэЄ чухэхЁютрэюую CSV
 [info] - should │ьяюЁЄєтрЄшё  ч юў│ъєтрэшьш ъ│ы№ъюёЄ ьш яюьшыюъ │ ёЄрэюь
-[info] Run completed in 349 milliseconds.
+[info] Run completed in 359 milliseconds.
 [info] Total number of tests run: 18
 [info] Suites: completed 2, aborted 0
 [info] Tests: succeeded 18, failed 0, canceled 0, ignored 0, pending 0
 [info] All tests passed.
-[success] Total time: 1 s, completed 3 ╨│╤А╤Г╨┤. 2026тАп╤А., 01:47:23
+[success] Total time: 1 s, completed 3 ╨│╤А╤Г╨┤. 2026тАп╤А., 01:48:56

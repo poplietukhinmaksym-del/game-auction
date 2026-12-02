@@ -14,7 +14,7 @@ Scala 2.13 + ScalaTest. Домен: аукціон ігрових предмет
 ## Генерація журналу (500 000 рядків)
 
 ```
-python generate_auction_log.py --rows 500000 --seed 42 --out ..\testdata\variant_NN_auction_items.csv
+python generate_auction_log.py --rows 500000 --seed 42 --out ..\generated\auction_events.csv
 ```
 
 ## Запуск
