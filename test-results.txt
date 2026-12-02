@@ -1,0 +1,40 @@
+﻿[info] welcome to sbt 1.10.1 (Eclipse Adoptium Java 21.0.13.1)
+[info] loading project definition from D:\Scala\auction\project
+[info] loading settings for project root from build.sbt ...
+[info] set current project to game-auction (in build file:/D:/Scala/auction/)
+[info] AuctionSpec:
+[info] ┘ющэю тшёЄртыхэшщ ыюЄ
+[info] - should эх ьрЄш ёЄртюъ │ ы│фхЁр, Ў│эр фюЁ│тэ■║ ёЄрЁЄют│щ
+[info] ╥шяютшщ ёЎхэрЁ│щ ЄюЁу│т
+[info] - should тшчэрўрЄш ы│фхЁр, ъ│ы№ъ│ёЄ№ ёЄртюъ, Ё│чэшЎ■ Ў│э │ яютхЁЄрЄш чюыюЄю
+[info] ╤Єртър
+[info] - should т│фїшы Єшё ,  ъ∙ю эх яхЁхтш∙є║ яюЄюўэє эр ь│э│ьры№эшщ ъЁюъ
+[info] - should т│фїшы Єшё ,  ъ∙ю эшцўр чр ёЄрЁЄютє Ў│эє (яхЁ°р ёЄртър)
+[info] - should эх чь│э■трЄш ёЄрэ │ эх ЁрїєтрЄшё  яЁш т│фїшыхээ│
+[info] - should т│фїшы Єшё ,  ъ∙ю ы│фхЁ яхЁхсштр║ ёрь ёхсх, рсю ёєьр эхъюЁхъЄэр
+[info] - should т│фїшы Єшё ,  ъ∙ю фюё ур║ Ў│эш тшъєяє
+[info] ─юёЄЁюъютшщ тшъєя
+[info] - should чръЁшЄш рєъЎ│юэ, яютхЁэєЄш чюыюЄю ы│фхЁє │ чрсюЁюэшЄш эют│ ёЄртъш
+[info] - should сєЄш эхфюёЄєяэшь фы  ыюЄр схч Ў│эш тшъєяє
+[info] ┬шёЄртыхээ  ыюЄр
+[info] - should т│фїшы Єш эхъюЁхъЄэ│ ярЁрьхЄЁш
+[info] EventImportSpec:
+[info] ╧рЁёхЁ
+[info] - should яхЁхЄтюЁ■трЄш тры│фэ│ Ё фъш эр Єшя│чютрэ│ яюф│┐
+[info] - should фюяютэ■трЄш Ё фюъ фю 5 ъюыюэюъ,  ъ∙ю ъ│эЎхт│ яюЁюцэ│ ъюыюэъш т│фёєЄэ│
+[info] - should яютхЁЄрЄш Left (схч тшэ Єъ│т) фы  ч│яёютрэшї Ё фъ│т
+[info] ▓ьяюЁЄ Єшяютюую ёЎхэрЁ│■
+[info] - should чуюЁэєЄш яюф│┐ є ёЄрэ │ яюЁрїєтрЄш яюърчэшъш
+[info] - should чръЁшЄш ыюЄ я│ёы  тшъєяє, яютхЁэєЄш чюыюЄю ы│фхЁє │ т│фїшышЄш я│чэ│°│ ёЄртъш
+[info] ╟рсюЁюэхэ│ юяхЁрЎ│┐
+[info] - should яюЄЁряы Єш є ruleViolations │ эх чь│э■трЄш ёЄрэ
+[info] ▓этрЁ│рэЄш
+[info] - should тш ты Єш эхя│фЄтхЁфцхэ│ яютхЁэхээ  т цєЁэры│
+[info] ╘ЁруьхэЄ чухэхЁютрэюую CSV
+[info] - should │ьяюЁЄєтрЄшё  ч юў│ъєтрэшьш ъ│ы№ъюёЄ ьш яюьшыюъ │ ёЄрэюь
+[info] Run completed in 349 milliseconds.
+[info] Total number of tests run: 18
+[info] Suites: completed 2, aborted 0
+[info] Tests: succeeded 18, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[success] Total time: 1 s, completed 3 ╨│╤А╤Г╨┤. 2026тАп╤А., 01:47:23
