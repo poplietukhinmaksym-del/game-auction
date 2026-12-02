@@ -1,0 +1,45 @@
+﻿[info] welcome to sbt 1.10.1 (Eclipse Adoptium Java 21.0.13.1)
+[info] loading project definition from D:\Scala\auction\project
+[info] loading settings for project root from build.sbt ...
+[info] set current project to game-auction (in build file:/D:/Scala/auction/)
+[info] running auction.ImportMain generated/auction_events.csv
+File:               generated/auction_events.csv
+Records:            500000  (imported in 1368 ms)
+Accepted events:    473806
+Parse errors:       25000  (5,00%)
+   InvalidField       12584
+   UnexpectedField    2468
+   UnknownEvent       7518
+   WrongColumnCount   2430
+Rule violations:    1194
+   AlreadyLeading     163
+   AuctionClosed      175
+   BidReachesBuyout   163
+   BidTooLow          171
+   NoBuyoutAvailable  170
+   UnexpectedRefund   164
+   UnknownLot         188
+First parse errors:
+   line 4: 'BID,L000682,player097,--,' -> InvalidField(amount,--,not an integer)
+   line 11: 'BID,L000227,player138,abc,' -> InvalidField(amount,abc,not an integer)
+   line 17: 'REFUND,L000926,player052,806,xyz' -> UnexpectedField(p4,xyz)
+   line 41: 'BIDD,L000396,player025,234,' -> UnknownEvent(BIDD)
+   line 42: 'CANCEL,L000452,player024,198,' -> UnknownEvent(CANCEL)
+First rule violations:
+   line 256: RefundIssued(LotId(L000019),PlayerName(player119),33867) -> UnexpectedRefund(player119,33867)
+   line 933: RefundIssued(LotId(L000035),PlayerName(player188),7647) -> UnexpectedRefund(player188,7647)
+   line 1081: BidMade(LotId(L000042),PlayerName(player034),1700) -> BidReachesBuyout(1700,1700)
+   line 1299: BidMade(LotId(L000030),PlayerName(player131),2249) -> BidTooLow(2249,2250)
+   line 1621: RefundIssued(LotId(L000044),PlayerName(player035),28187) -> UnexpectedRefund(player035,28187)
+
+Lots:               4950 (open 3083, bought out 1867)
+Total bids:         235001
+Total refunded:     902861070
+Buyout volume:      7922700
+Gold in escrow:     11562745
+Top lots by price:  Vector((L000546,65400), (L001181,52200), (L000096,51700))
+Top lots by bids:   Vector((L000670,635), (L000260,562), (L000546,550))
+Top bidders:        Vector((player018,1280), (player188,1268), (player191,1260))
+
+Invariants: OK
+[success] Total time: 3 s, completed 2 груд. 2026 р., 23:56:18
